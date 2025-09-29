@@ -1,0 +1,11 @@
+/Users/afonsomiguel/Downloads/teste_download/target/debug/deps/ipnet-583d6d5a7bb02822.d: /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/lib.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipext.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipnet.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/parser.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/mask.rs
+
+/Users/afonsomiguel/Downloads/teste_download/target/debug/deps/libipnet-583d6d5a7bb02822.rlib: /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/lib.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipext.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipnet.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/parser.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/mask.rs
+
+/Users/afonsomiguel/Downloads/teste_download/target/debug/deps/libipnet-583d6d5a7bb02822.rmeta: /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/lib.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipext.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipnet.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/parser.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/mask.rs
+
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/lib.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipext.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/ipnet.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/parser.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ipnet-2.10.1/src/mask.rs:

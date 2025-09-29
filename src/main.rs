@@ -1,10 +1,11 @@
 use std::time::{Duration, Instant};
+use std::thread;
 mod download;
 use download::download_file;
 
-const URL: &str = "https://royalcast.com.br/files";
 
 fn main() {
+    let URL = "https://royalcast.com.br/files".to_string();
     let filename_list = vec![
         "arquivo_1.jpg",
         "arquivo_2.jpg",
@@ -18,8 +19,17 @@ fn main() {
     ];
 
     let start = Instant::now();
+
+    let mut handles = vec![];
     for filename in filename_list {
-        download_file(URL, filename);
+        let url_cloned = URL.clone();
+        let h = thread::spawn(move ||{
+            download_file(url_cloned.as_str(), filename);
+        });
+        handles.push(h);
+    }
+    for h in handles{
+        h.join().unwrap();
     }
     let duration: Duration = start.elapsed();
     println!(
