@@ -1,0 +1,11 @@
+/Users/afonsomiguel/Downloads/teste_download/target/debug/deps/bitflags-afb245b5785209fc.d: /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/lib.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/iter.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/parser.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/traits.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/public.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/internal.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/external.rs
+
+/Users/afonsomiguel/Downloads/teste_download/target/debug/deps/libbitflags-afb245b5785209fc.rmeta: /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/lib.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/iter.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/parser.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/traits.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/public.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/internal.rs /Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/external.rs
+
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/lib.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/iter.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/parser.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/traits.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/public.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/internal.rs:
+/Users/afonsomiguel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.6.0/src/external.rs:
